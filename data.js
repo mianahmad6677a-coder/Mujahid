@@ -1,10 +1,10 @@
 // Sirf yahi file edit karein. Jo cheez nahi chahiye usay "" ya [] kar dein.
 const portfolioData = {
-  name: "Ali Raza",
-  roles: ["Graphic Designer", "Video Editor", "Website Developer"],
-  tagline: "I design brands, edit videos and build websites for small businesses.",
+  name:  "Mujahid",
+  roles: ["Graphic Designer",
+  tagline: "I design logos, social media posts and brand identities for small businesses.",
   profileImage: "images/profile.jpeg",
-  about: "I’m a creative professional working in graphic design, video editing and website development. I help businesses and creators look good online, from logos and social media posts to engaging videos and responsive websites. I focus on clean design, clear communication and timely delivery.",
+  about: "I’m a graphic designer who helps businesses and creators look good online, from logos and social media posts to flyers and complete brand identities. I focus on clean design, clear communication and timely delivery.",
 
   info: {
     City: "Lahore, Pakistan",
