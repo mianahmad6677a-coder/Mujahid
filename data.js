@@ -1,7 +1,7 @@
 // Sirf yahi file edit karein. Jo cheez nahi chahiye usay "" ya [] kar dein.
 const portfolioData = {
-  name:  "Mujahid",
-  roles: ["Graphic Designer",
+  name: "Mujahid",
+  roles: ["Graphic Designer"],
   tagline: "I design logos, social media posts and brand identities for small businesses.",
   profileImage: "images/profile.jpeg",
   about: "I’m a graphic designer who helps businesses and creators look good online, from logos and social media posts to flyers and complete brand identities. I focus on clean design, clear communication and timely delivery.",
@@ -15,18 +15,16 @@ const portfolioData = {
   },
 
   services: [
-    { title: "Graphic design", text: "Logos, social media posts, flyers and brand identity that keep your business looking consistent." },
-    { title: "Video editing", text: "Reels, promos and YouTube videos with clean cuts, captions, colour and sound." },
-    { title: "Website development", text: "Fast, responsive websites that work well on phones and are easy to update." }
+    { title: "Logo and brand identity", text: "Logos, colours and fonts that keep your business looking consistent." },
+    { title: "Social media posts", text: "Clean, eye-catching posts for Facebook and Instagram." },
+    { title: "Flyers and print design", text: "Flyers and menus with a clear layout, ready to print." }
   ],
 
-  skills: ["Photoshop", "Illustrator", "Premiere Pro", "After Effects", "HTML", "CSS", "JavaScript"],
+  skills: ["Photoshop", "Illustrator"],
 
   // category se filter buttons khud bante hain
   projects: [
-    { title: "Cafe brand identity", category: "Design", image: "images/project1.jpg", text: "Logo, menu and social posts.", link: "" },
-    { title: "Product promo video", category: "Video", image: "images/project2.jpg", text: "30 second ad edit.", link: "https://youtube.com/" },
-    { title: "Restaurant website", category: "Web", image: "images/project3.jpg", text: "Responsive one page site.", link: "https://example.com/" }
+    { title: "Cafe brand identity", category: "Design", image: "images/project1.jpg", text: "Logo, menu and social posts.", link: "" }
   ],
 
   education: [
@@ -36,8 +34,7 @@ const portfolioData = {
 
   // link mein certificate ki image ya PDF ka path dein
   certificates: [
-    { title: "Graphic Design Course", place: "Institute name", year: "2023", link: "" },
-    { title: "Web Development Course", place: "Institute name", year: "2024", link: "" }
+    { title: "Graphic Design Course", place: "Institute name", year: "2023", link: "" }
   ],
 
   links: {
