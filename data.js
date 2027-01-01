@@ -30,12 +30,13 @@ const portfolioData = {
   ],
 
   education: [
-    { title: "MBA, Graphics", place: "Virtual University of Pakistan", year: "2018" }
+    { title: "MBA, Graphics", place: "Virtual University of Pakistan", year:''2016_ "2018" }
   ],
 
   // link mein certificate ki image ya PDF ka path dein
   certificates: [
-    { title: "Graphic Design Course", place: "Institute name", year: "2023", link: "" }
+{ title: "Presentation Design Fundamentals", place: "Presentation Guild", year: "2021", link: "" },
+    { title: "Microsoft PowerPoint Associate", place: "Microsoft", year: "2019", link: "" }
   ],
 
   links: {
