@@ -30,8 +30,7 @@ const portfolioData = {
   ],
 
   education: [
-    { title: "BS Computer Science", place: "Your University", year: "2020 – 2024" },
-    { title: "Intermediate", place: "Your College", year: "2018 – 2020" }
+    { title: "MBA, Graphics", place: "Virtual University of Pakistan", year: "2018" }
   ],
 
   // link mein certificate ki image ya PDF ka path dein
@@ -42,8 +41,8 @@ const portfolioData = {
   links: {
     Facebook: "https://facebook.com/yourname",
     Instagram: "https://instagram.com/yourname",
-    Fiverr: "https://www.fiverr.com/users/mujahid063/manage_gigs
-    Upwork: https://www.upwork.com/nx/s/find-work/
+    Fiverr: "https://www.fiverr.com/mujahid063",
+    Upwork: "", // https://www.upwork.com/nx/s/find-work/
     WhatsApp: "https://wa.me/923164515283"
   }
 };
