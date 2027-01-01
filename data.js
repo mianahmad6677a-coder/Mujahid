@@ -42,7 +42,7 @@ const portfolioData = {
   links: {
     Facebook: "https://facebook.com/yourname",
     Instagram: "https://instagram.com/yourname",
-    Fiverr: "https://www.fiverr.com/mujahid063",
+    Fiverr: "https://www.fiverr.com/users/mujahid063/manage_gigs
     Upwork: https://www.upwork.com/nx/s/find-work/
     WhatsApp: "https://wa.me/923164515283"
   }
